@@ -41,10 +41,19 @@
 </tr>
 </table>
 
-</div>
+---
 
+<h3 align="center">Tech Stack & Tools</h3>
+
+<p align="center">
+  <img src="https://stats.pphat.top/icons?name=html,css,js,mysql,php,laravel,python,git,github,kalilinux&effect=wave&columns=5" />
+</p>
+
+<br>
 
 ---
+
+</div>
 
 <br/><br/>
 
@@ -68,16 +77,17 @@
   </a>
 </p>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
+</div>
+
+
 <br>
-
----
-
-<h3 align="center">Tech Stack & Tools</h3>
-
-<p align="center">
-  <img src="https://stats.pphat.top/icons?name=html,css,js,mysql,php,laravel,python,git,github,kalilinux&effect=wave&columns=5" />
-</p>
-
-<br>
-
----
