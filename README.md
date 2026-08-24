@@ -1,10 +1,5 @@
 
 
-<div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=30&pause=1000&color=FFFFFF&width=435&lines=+Backend+developer+in+training;The+world+is+yours." alt="Typing SVG" /></a>
-</div>
-
-
 ![Profile Views](https://komarev.com/ghpvc/?username=Prata-del&style=flat-square&color=000000&label=PROFILE+VIEWS)
 
 
@@ -48,24 +43,62 @@
 
 </div>
 
-<br/><br/>
-## Technologies
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=FFFFFF)
-![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
-![PHP](https://img.shields.io/badge/PHP-111?style=for-the-badge&logo=php&logoColor=FFFFFF)
-![Java](https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java&logoColor=FFFFFF)
-![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=FFFFFF)
-![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=FFFFFF)
-![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VSCode](https://img.shields.io/badge/VSCode-111?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
-
-</div>
-
-
 
 ---
 
 <br/><br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Connect With Me</h3>
+
+<p align="center">
+  <a href="https://github.com/pangeran-droid">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://t.me/pangeran1337">
+    <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/>
+  </a>
+  <a href="mailto:ranject6@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
+  </a>
+  <a href="https://discord.gg/7rvj3xkZ">
+    <img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"/>
+  </a>
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Github Stats</h3>
+
+<p align="center">
+  <img height="190" src="https://stats.pphat.top/languages?username=pangeran-droid&type=card" />
+  <img height="190" src="https://stats.pphat.top/languages?username=pangeran-droid&type=pie" />
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Tech Stack & Tools</h3>
+
+<p align="center">
+  <img src="https://stats.pphat.top/icons?name=html,css,js,mysql,php,laravel,python,git,github,kalilinux&effect=wave&columns=5" />
+</p>
+
+<br>
+
+---
